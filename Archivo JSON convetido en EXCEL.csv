@@ -1,0 +1,21 @@
+nombreProducto,descripcion,precio,cantidad,estadoProducto
+Laptop Dell Inspiron 15,Laptop con procesador Intel i5 y 8GB RAM,14500,25,DISPONIBLE
+Mouse Logitech MX Master 3,Mouse inalámbrico ergonómico,1800,50,DISPONIBLE
+Teclado Mecánico Redragon,Teclado mecánico RGB para gaming,1200,40,DISPONIBLE
+"Monitor Samsung 24""",Monitor Full HD LED,3500,30,DISPONIBLE
+Disco SSD Kingston 1TB,Unidad de estado sólido de alta velocidad,1600,60,DISPONIBLE
+Memoria RAM Corsair 16GB,DDR4 3200MHz,1400,45,DISPONIBLE
+Tarjeta Gráfica NVIDIA RTX 4060,GPU para gaming y diseño,8500,15,DISPONIBLE
+Procesador AMD Ryzen 5 5600X,CPU de 6 núcleos,3200,20,DISPONIBLE
+Fuente de Poder EVGA 600W,Fuente certificada 80 Plus,900,35,DISPONIBLE
+Gabinete Gamer NZXT,Gabinete ATX con panel de vidrio,2200,18,DISPONIBLE
+Laptop HP Pavilion,Laptop con Ryzen 7 y 16GB RAM,17500,12,DISPONIBLE
+Mouse Pad XL,Alfombrilla grande para gaming,300,70,DISPONIBLE
+Webcam Logitech C920,Cámara Full HD para videollamadas,1500,25,DISPONIBLE
+Audífonos HyperX Cloud II,Headset gamer con sonido envolvente,2000,30,DISPONIBLE
+Switch TP-Link 8 Puertos,Switch Ethernet Gigabit,600,40,DISPONIBLE
+Router ASUS Dual Band,Router WiFi 6 de alta velocidad,2500,22,DISPONIBLE
+Disco Duro Externo Seagate 2TB,Almacenamiento portátil USB 3.0,1800,28,DISPONIBLE
+Docking Station USB-C,Adaptador multipuerto para laptops,1300,20,DISPONIBLE
+Tablet Lenovo Tab M10,Tablet Android de 10 pulgadas,4200,15,DISPONIBLE
+Impresora HP DeskJet,Impresora multifuncional WiFi,2100,18,DISPONIBLE

@@ -1,0 +1,142 @@
+[
+  {
+    "nombreProducto": "Laptop Dell Inspiron 15",
+    "descripcion": "Laptop con procesador Intel i5 y 8GB RAM",
+    "precio": 14500.0,
+    "cantidad": 25,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Mouse Logitech MX Master 3",
+    "descripcion": "Mouse inalámbrico ergonómico",
+    "precio": 1800.0,
+    "cantidad": 50,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Teclado Mecánico Redragon",
+    "descripcion": "Teclado mecánico RGB para gaming",
+    "precio": 1200.0,
+    "cantidad": 40,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Monitor Samsung 24\"",
+    "descripcion": "Monitor Full HD LED",
+    "precio": 3500.0,
+    "cantidad": 30,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Disco SSD Kingston 1TB",
+    "descripcion": "Unidad de estado sólido de alta velocidad",
+    "precio": 1600.0,
+    "cantidad": 60,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Memoria RAM Corsair 16GB",
+    "descripcion": "DDR4 3200MHz",
+    "precio": 1400.0,
+    "cantidad": 45,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Tarjeta Gráfica NVIDIA RTX 4060",
+    "descripcion": "GPU para gaming y diseño",
+    "precio": 8500.0,
+    "cantidad": 15,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Procesador AMD Ryzen 5 5600X",
+    "descripcion": "CPU de 6 núcleos",
+    "precio": 3200.0,
+    "cantidad": 20,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Fuente de Poder EVGA 600W",
+    "descripcion": "Fuente certificada 80 Plus",
+    "precio": 900.0,
+    "cantidad": 35,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Gabinete Gamer NZXT",
+    "descripcion": "Gabinete ATX con panel de vidrio",
+    "precio": 2200.0,
+    "cantidad": 18,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Laptop HP Pavilion",
+    "descripcion": "Laptop con Ryzen 7 y 16GB RAM",
+    "precio": 17500.0,
+    "cantidad": 12,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Mouse Pad XL",
+    "descripcion": "Alfombrilla grande para gaming",
+    "precio": 300.0,
+    "cantidad": 70,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Webcam Logitech C920",
+    "descripcion": "Cámara Full HD para videollamadas",
+    "precio": 1500.0,
+    "cantidad": 25,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Audífonos HyperX Cloud II",
+    "descripcion": "Headset gamer con sonido envolvente",
+    "precio": 2000.0,
+    "cantidad": 30,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Switch TP-Link 8 Puertos",
+    "descripcion": "Switch Ethernet Gigabit",
+    "precio": 600.0,
+    "cantidad": 40,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Router ASUS Dual Band",
+    "descripcion": "Router WiFi 6 de alta velocidad",
+    "precio": 2500.0,
+    "cantidad": 22,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Disco Duro Externo Seagate 2TB",
+    "descripcion": "Almacenamiento portátil USB 3.0",
+    "precio": 1800.0,
+    "cantidad": 28,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Docking Station USB-C",
+    "descripcion": "Adaptador multipuerto para laptops",
+    "precio": 1300.0,
+    "cantidad": 20,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Tablet Lenovo Tab M10",
+    "descripcion": "Tablet Android de 10 pulgadas",
+    "precio": 4200.0,
+    "cantidad": 15,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Impresora HP DeskJet",
+    "descripcion": "Impresora multifuncional WiFi",
+    "precio": 2100.0,
+    "cantidad": 18,
+    "estadoProducto": "DISPONIBLE"
+  }
+]
